@@ -1,0 +1,27 @@
+{
+  "protocol": "course-v1",
+  "sim_commit": "2c36be484fe4f3eb5abc1c73c03597a887ef68fd",
+  "scope": "One seed per official task; results across development versions, not one frozen policy sweep.",
+  "initial_successes": 9,
+  "tasks_with_a_passing_run": 18,
+  "results": [
+    {"task":"2x5","profile":"advanced","seed":0,"initial":{"score":0,"max_score":10,"passed":false,"by_box":null,"steps":31},"passing_run":{"score":10,"max_score":10,"passed":true,"steps":1160},"stage":"active_handeye"},
+    {"task":"2x10","profile":"advanced","seed":0,"initial":{"score":0,"max_score":20,"passed":false,"by_box":null,"steps":31},"passing_run":{"score":20,"max_score":20,"passed":true,"steps":2269},"stage":"active_handeye"},
+    {"task":"missing-columns","profile":"basic","seed":0,"initial":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":949},"passing_run":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":949},"stage":"initial_course_run"},
+    {"task":"2x10-missing-columns","profile":"basic","seed":0,"initial":{"score":20,"max_score":20,"passed":true,"by_box":[20],"steps":2115},"passing_run":{"score":20,"max_score":20,"passed":true,"by_box":[20],"steps":2115},"stage":"initial_course_run"},
+    {"task":"partial-gaps","profile":"basic","seed":0,"initial":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":893},"passing_run":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":893},"stage":"initial_course_run"},
+    {"task":"2x10-partial-gaps","profile":"basic","seed":0,"initial":{"score":15,"max_score":20,"passed":false,"by_box":[15],"steps":1767},"passing_run":{"score":20,"max_score":20,"passed":true,"steps":2230,"by_box":[20]},"stage":"batch_size_and_motion"},
+    {"task":"cross-column","profile":"basic","seed":0,"initial":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":889},"passing_run":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":889},"stage":"initial_course_run"},
+    {"task":"2x10-cross-column","profile":"basic","seed":0,"initial":{"score":15,"max_score":20,"passed":false,"by_box":[15],"steps":1622},"passing_run":{"score":20,"max_score":20,"passed":true,"steps":2203,"by_box":[20]},"stage":"batch_size_and_motion"},
+    {"task":"sparse-exact-ten","profile":"basic","seed":0,"initial":{"score":0,"max_score":10,"passed":false,"by_box":[0],"steps":110},"passing_run":{"score":10,"max_score":10,"passed":true,"steps":2849,"by_box":[10]},"stage":"batch_size_and_motion"},
+    {"task":"2x10-sparse-exact-twenty","profile":"basic","seed":0,"initial":{"score":5,"max_score":20,"passed":false,"by_box":[5],"steps":475},"passing_run":{"score":20,"max_score":20,"passed":true,"steps":2243,"by_box":[20]},"stage":"batch_size_and_motion"},
+    {"task":"tilted","profile":"basic","seed":0,"initial":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":957},"passing_run":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":957},"stage":"initial_course_run"},
+    {"task":"2x10-tilted","profile":"basic","seed":0,"initial":{"score":20,"max_score":20,"passed":true,"by_box":[20],"steps":2065},"passing_run":{"score":20,"max_score":20,"passed":true,"by_box":[20],"steps":2065},"stage":"initial_course_run"},
+    {"task":"whole-row-lean","profile":"basic","seed":0,"initial":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":957},"passing_run":{"score":10,"max_score":10,"passed":true,"by_box":[10],"steps":957},"stage":"initial_course_run"},
+    {"task":"2x10-whole-row-lean","profile":"basic","seed":0,"initial":{"score":20,"max_score":20,"passed":true,"by_box":[20],"steps":2065},"passing_run":{"score":20,"max_score":20,"passed":true,"by_box":[20],"steps":2065},"stage":"initial_course_run"},
+    {"task":"prefilled","profile":"basic","seed":0,"initial":{"score":5,"max_score":5,"passed":true,"by_box":[10],"steps":409},"passing_run":{"score":5,"max_score":5,"passed":true,"by_box":[10],"steps":409},"stage":"initial_course_run"},
+    {"task":"two-boxes","profile":"basic","seed":0,"initial":{"score":10,"max_score":10,"passed":false,"by_box":[10,10],"steps":2227},"passing_run":{"score":10,"max_score":10,"passed":true,"steps":1190,"by_box":[5,5]},"stage":"tray_axis_or_quota"},
+    {"task":"rotated-target","profile":"basic","seed":0,"initial":{"score":0,"max_score":10,"passed":false,"by_box":[0],"steps":31},"passing_run":{"score":10,"max_score":10,"passed":true,"steps":1240,"by_box":[10]},"stage":"tray_axis_or_quota"},
+    {"task":"variable-prefill","profile":"basic","seed":0,"initial":{"score":0,"max_score":3,"passed":false,"by_box":[7],"steps":164},"passing_run":{"score":3,"max_score":3,"passed":true,"steps":629,"by_box":[10]},"stage":"batch_size_and_motion"}
+  ]
+}
