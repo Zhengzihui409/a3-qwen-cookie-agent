@@ -1,0 +1,17 @@
+{
+  "seed": 1365382907,
+  "turns": [
+    {
+      "menu_sha": "e4b2a92a7a39585932a1ce2a707546761d9b7e00e2df0730e9c7a327a522a39f",
+      "image_sha": "4867c2f07bebb05b4ad02a9d701a1ec12940904ac076c5a244db56dad69fa190",
+      "prompt_sha": "38b368f8ae4030c0bef919b90ba7ec32ac8c1e3c0230f87edfbf4ccb2fd9c18f",
+      "choice": "OS"
+    },
+    {
+      "menu_sha": "21c17469aac0aa30357c78585f2afb7d7c7d31b4225dbfd85c493b0127a97bbf",
+      "image_sha": "064fc5390daf26a02656f9fcf0b8992f08e12f69a645bbef014f24754843dbe2",
+      "prompt_sha": "58d4f1d79d8954db10335fca5824adde079ad0de36ba89f68e0ec1ef14c16c9b",
+      "choice": "M/5/S2/T1C1"
+    }
+  ]
+}

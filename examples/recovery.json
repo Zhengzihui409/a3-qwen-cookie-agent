@@ -1,0 +1,90 @@
+{
+  "affected_case": {
+    "before": {
+      "seed": 1365382907,
+      "score": 5,
+      "max_score": 10,
+      "target_counts": [
+        0,
+        5
+      ],
+      "native_success": false,
+      "policy_verified_batches": 1,
+      "new_api_calls": 0,
+      "wall_seconds": 340.76
+    },
+    "after": {
+      "seed": 1365382907,
+      "score": 10,
+      "max_score": 10,
+      "target_counts": [
+        5,
+        5
+      ],
+      "native_success": true,
+      "policy_verified_batches": 1,
+      "new_api_calls": 0,
+      "wall_seconds": 385.26
+    }
+  },
+  "regression": {
+    "before": {
+      "seed": 1907426813,
+      "score": 10,
+      "max_score": 10,
+      "target_counts": [
+        5,
+        5
+      ],
+      "native_success": true,
+      "policy_verified_batches": 1,
+      "new_api_calls": 0,
+      "wall_seconds": 261.06
+    },
+    "after": {
+      "seed": 1907426813,
+      "score": 10,
+      "max_score": 10,
+      "target_counts": [
+        5,
+        5
+      ],
+      "native_success": true,
+      "policy_verified_batches": 1,
+      "new_api_calls": 0,
+      "wall_seconds": 251.21
+    }
+  },
+  "recovery_events": [
+    {
+      "step": 877,
+      "phase": "LOCATE",
+      "event": "source_view_return",
+      "reference_age_s": 39.54999999996582,
+      "additional_lift_m": 0.0
+    },
+    {
+      "step": 931,
+      "phase": "LOCATE",
+      "event": "source_view_return_ended",
+      "next_phase": "LOCATE"
+    }
+  ],
+  "decision_trace": [
+    {
+      "turn": 1,
+      "choice": "OS",
+      "candidate_transfers": 0
+    },
+    {
+      "turn": 2,
+      "choice": "M/5/S2/T1C1",
+      "candidate_transfers": 72
+    },
+    {
+      "turn": 3,
+      "choice": "M/5/S1/T2C1",
+      "candidate_transfers": 40
+    }
+  ]
+}

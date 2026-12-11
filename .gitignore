@@ -1,0 +1,11 @@
+.venv/
+.deps/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+runs/
+.env
+.env.*
+*.pem
+*.key
+*.log
